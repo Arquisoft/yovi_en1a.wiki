@@ -5,4 +5,4 @@
 - [16/02/2026 - Session 3](https://github.com/Arquisoft/yovi_en1a/wiki/Session-3)
 - [23/02/2026 - Version 0.0.1 Revision]()
 # Architectural decisions
-- [DBMS](https://github.com/Arquisoft/yovi_en1a/wiki/DBMS-‐-Decision)
+- [MongoDB as our DBMS](https://github.com/Arquisoft/yovi_en1a/wiki/DBMS-‐-Decision)
