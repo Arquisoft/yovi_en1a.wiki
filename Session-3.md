@@ -13,7 +13,7 @@
 |:---------|:----------------|
 | Create Deliverable issues for self-report | **Everyone** |
 | Deploy version 0.0.1 when the documentation is finished | **Everyone** |
-| Connect WebApp to Rust | [Donato Giuliano](https://github.com/donatogiuliano), Marvin Kickel |
+| [Connect WebApp to Gamey](https://github.com/Arquisoft/yovi_en1a/issues/12) | [Donato Giuliano](https://github.com/donatogiuliano), Marvin Kickel |
 
 # ✅ Finished Tasks 
 | **Task** | **Assigned To** |
