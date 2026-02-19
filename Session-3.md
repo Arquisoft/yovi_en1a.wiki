@@ -6,7 +6,7 @@
 - [Clara Fernández Pérez](https://github.com/megu-hub)
 - [Emre Sen](https://github.com/emresen12)
 - [Donato Giuliano](https://github.com/donatogiuliano)
-- Marvin Kickel
+- [Marvin Kickel] (https://github.com/m8rvin)
 ---
 # 📝 To-Do
 | **Task** | **Assigned To** |
