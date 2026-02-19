@@ -6,14 +6,14 @@
 - [Clara Fernández Pérez](https://github.com/megu-hub)
 - [Emre Sen](https://github.com/emresen12)
 - [Donato Giuliano](https://github.com/donatogiuliano)
-- [Marvin Kickel] (https://github.com/m8rvin)
+- [Marvin Kickel](https://github.com/m8rvin)
 ---
 # 📝 To-Do
 | **Task** | **Assigned To** |
 |:---------|:----------------|
 | Create Deliverable issues for self-report | **Everyone** |
 | Deploy version 0.0.1 when the documentation is finished | **Everyone** |
-| [Connect WebApp to Gamey](https://github.com/Arquisoft/yovi_en1a/issues/12) | [Donato Giuliano](https://github.com/donatogiuliano), Marvin Kickel |
+| [Connect WebApp to Gamey](https://github.com/Arquisoft/yovi_en1a/issues/12) | [Donato Giuliano](https://github.com/donatogiuliano), [Marvin Kickel](https://github.com/m8rvin) |
 
 # ✅ Finished Tasks 
 | **Task** | **Assigned To** |
