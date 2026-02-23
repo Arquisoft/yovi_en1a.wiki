@@ -12,7 +12,7 @@
 |:---------|:----------------|
 | [DBMS linked to the game](https://github.com/Arquisoft/yovi_en1a/issues/14) | [Clara Fernández Pérez](https://github.com/megu-hub) |
 | [Connect WebApp to Gamey](https://github.com/Arquisoft/yovi_en1a/issues/12) | [Donato Giuliano](https://github.com/donatogiuliano), [Marvin Kickel](https://github.com/m8rvin) |
-| [Basic React UI for the game](https://github.com/Arquisoft/yovi_en1a/issues/20) | [Clara Fernández Pérez](https://github.com/megu-hub) |
+| [Basic React UI for the game](https://github.com/Arquisoft/yovi_en1a/issues/20) | [Clara Fernández Pérez](https://github.com/megu-hub), [Emre Sen](https://github.com/emresen12) |
 | [Improve Bot logic in the game](https://github.com/Arquisoft/yovi_en1a/issues/21) | [Olga Alonso Grela](https://github.com/uo288066) |
 | [Fix documentation](https://github.com/Arquisoft/yovi_en1a/issues/22) | [Clara Fernández Pérez](https://github.com/megu-hub), [Olga Alonso Grela](https://github.com/uo288066), [Emre Sen](https://github.com/emresen12) |
 
