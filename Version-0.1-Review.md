@@ -12,7 +12,8 @@
 |:---------|:----------------|
 | DBMS linked to the game | [Clara Fernández Pérez](https://github.com/megu-hub) |
 | [Connect WebApp to Gamey](https://github.com/Arquisoft/yovi_en1a/issues/12) | [Donato Giuliano](https://github.com/donatogiuliano), [Marvin Kickel](https://github.com/m8rvin) |
-| Basic React UI for the game | N/A |
+| Basic React UI for the game | [Clara Fernández Pérez](https://github.com/megu-hub) |
+| Improve Bot logic in the game | [Olga Alonso Grela](https://github.com/uo288066) |
 
 # ✅ Finished Tasks 
 | **Task** | **Assigned To** |
