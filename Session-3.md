@@ -26,3 +26,5 @@
 
 # 📌 Decisions
 - We decided to change the DataBase system to MongoDB.
+---
+Made by [Olga Alonso Grela](https://github.com/uo288066)
