@@ -14,3 +14,5 @@
 - Read the project statement.
 # 📌 Decisions
 - **DataBase:** We decided to use MsSQL since we all have already used SQL language before.   
+---
+Made by [Olga Alonso Grela](https://github.com/uo288066)
