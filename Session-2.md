@@ -22,3 +22,5 @@
 
 # 📌 Decisions
 - We assigned the Documentation sections based on our preferences and workload.
+---
+Made by [Olga Alonso Grela](https://github.com/uo288066)
