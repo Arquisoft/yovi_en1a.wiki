@@ -6,7 +6,7 @@
 - [23/02/2026 - Version 0.1 Review](https://github.com/Arquisoft/yovi_en1a/wiki/Version-0.1-Review)
 ## Sprint 1 (Vesion 1.0 Prototype)
 - [02/03/2026 - Week 5](https://github.com/Arquisoft/yovi_en1a/wiki/Session-4)
-- [09/03/2026 - Week 6]()
+- [09/03/2026 - Week 6](https://github.com/Arquisoft/yovi_en1a/wiki/Session-5)
 - [16/03/2026 - Week 7]()
 ---
 # Architectural Decision Record
