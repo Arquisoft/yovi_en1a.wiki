@@ -1,4 +1,3 @@
-# # Set MongoDB as our DBMS
 ## Status
 Accepted
 ## Context
