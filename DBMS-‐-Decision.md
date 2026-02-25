@@ -1,6 +1,6 @@
 # # Set MongoDB as our DBMS
 ## Status
-Proposed
+Accepted
 ## Context
 We will need a database for the backend of the game. The system must store player data, game sessions, and other game-related entities. The data model may evolve during development.
 ## Alternatives
