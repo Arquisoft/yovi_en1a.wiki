@@ -1,4 +1,3 @@
-# ADR: Microsoft Azure as VM Host
 ## Status
 Accepted
 
