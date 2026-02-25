@@ -9,5 +9,5 @@
 - [09/03/2026 - Week 6]()
 - [16/03/2026 - Week 7]()
 ---
-# Architectural decisions
+# Architectural Decision Record
 - [MongoDB as our DBMS](https://github.com/Arquisoft/yovi_en1a/wiki/DBMS-‐-Decision)
