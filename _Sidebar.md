@@ -11,3 +11,4 @@
 ---
 # Architectural Decision Record
 - [ADR: MongoDB as our DBMS](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-MongoDB-as-DBMS)
+- [ADR: Microsoft Azure as VM Host](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-Microsoft-Azure-as-VM-Host)
