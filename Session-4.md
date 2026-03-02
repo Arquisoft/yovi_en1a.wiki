@@ -1,6 +1,6 @@
 ## ⌚Date
 - **START:** 12:22 - Monday, 02/03/2026
-- **END:**   13:01 - Monday, 02/03/2026
+- **END:**   13:02 - Monday, 02/03/2026
 ## 👥 Participants
 - [Olga Alonso Grela](https://github.com/uo288066)
 - [Clara Fernández Pérez](https://github.com/megu-hub)
