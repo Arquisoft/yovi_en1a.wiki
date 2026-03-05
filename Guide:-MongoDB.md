@@ -23,4 +23,4 @@ Also, do NOT change the .env.test file, not only the test from users may fail, b
 - Right now, the /createuser creates a user having username, email, password, createdAt (time the user was added to the db, autoinserted).
 - The password is already hashed in user service using bcrypt.
 
-Any information you find relevant to include in this small guide, please lmk!
+Any information you find relevant to include in this guide, please lmk!
