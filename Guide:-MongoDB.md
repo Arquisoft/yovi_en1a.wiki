@@ -15,7 +15,8 @@ This file extension is already in the gitignore. But please, **the .env file wit
 **If you by accident create a .env.txt or something similar, that will be PUBLIC.**
 
 This are the credentials to store in the database, and as you may understand, uploading that is VERY dangerous.
-Also, do NOT change the .env.test file, not only the test from users may fail, but also dont put your username and password there, CREATE THE .env FILE SEPARATELY.
+
+Also, do NOT change the .env.test file, not only the test from users may fail, but also dont put your username and password there, CREATE THE .env FILE SEPARATELY. If you remove the NODE_ENV to test, it will upload the tests cases to the database and we do not want that.
 
 ## Explanation of the current implementation:
 - In order to connect to MongoDB, a secret called MONGODB_URI is already established.
