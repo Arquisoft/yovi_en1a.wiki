@@ -10,7 +10,7 @@ So then, the .env file has this format:
 With your user and password.
 
 ## VERY IMPORTANT: the .env file should NOT be uploaded to github
-This file extension is already in the gitignore. But please, **the .env file with your credentials should NOT be in a commit, in main, only in your local computer.**
+This file extension is already in the gitignore. But please, **the .env file with your credentials should NOT be in a pushed commit, in main, only in your local computer.**
 
 **If you by accident create a .env.txt or something similar, that will be PUBLIC.**
 
