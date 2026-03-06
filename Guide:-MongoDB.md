@@ -20,9 +20,10 @@ Also, do NOT change the .env.test file, not only the test from users may fail, b
 
 ## Explanation of the current implementation:
 - In order to connect to MongoDB, a secret called MONGODB_URI is already established.
-- .env.test file has the connection for the test.
+- .env.test file has the connection for the test of GitHub Actions.
 - Right now, the /createuser creates a user having username, email, password, createdAt (time the user was added to the db, autoinserted).
 - The password is already hashed in user service using bcrypt.
 - The login does not work YET as it finds all logins successful.
 
+Personally, I recommend you to have MongoDB Compass Desktop App installed. It must be open when you execute the code to connect to the database.
 Any information you find relevant to include in this guide, please lmk!
