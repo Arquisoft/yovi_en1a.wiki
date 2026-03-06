@@ -15,4 +15,4 @@
 - [ADR: Microsoft Azure as VM Host](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-Microsoft-Azure-as-VM-Host)
 ---
 ## Guides
-- [Guide: MongoDB](https://github.com/Arquisoft/yovi_en1a/wiki/)
+- [Basic info: MongoDB](https://github.com/Arquisoft/yovi_en1a/wiki/Guide:-MongoDB#important-mongodb-information)
