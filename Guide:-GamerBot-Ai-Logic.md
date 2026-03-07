@@ -1,4 +1,4 @@
-# 🤖 Wiki: GamerBot AI Logic
+# GamerBot AI Logic
 
 This page explains how the **GamerBot** makes decisions. We used a strategy called **Minimax** and a custom **Scoring System** to make the bot play smart.
 
