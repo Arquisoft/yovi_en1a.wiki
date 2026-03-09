@@ -1,6 +1,6 @@
 ## ⌚Date
 - **START:** 12:15 - Monday, 09/03/2026
-- **END:**   12: - Monday, 09/03/2026
+- **END:**   12:56 - Monday, 09/03/2026
 
 ## 👥 Participants
 - [Olga Alonso Grela](https://github.com/uo288066)
