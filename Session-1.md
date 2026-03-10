@@ -1,4 +1,4 @@
-## ⌚Date and Location
+## ⌚Date
 - **START:** 12:26 - Monday, 02/02/2026
 - **END:** 12:59 - Monday, 02/02/2026
 # 👥 Participants
