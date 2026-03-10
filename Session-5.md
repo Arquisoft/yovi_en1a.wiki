@@ -20,11 +20,11 @@
 # ✅ Finished Tasks 
 | **Task** | **Assigned To** |
 |:---------|:----------------|
-| [Lobby UI](https://github.com/Arquisoft/yovi_en1a/issues/42) | [Olga Alonso Grela](https://github.com/uo288066) |
 | [Board UI](https://github.com/Arquisoft/yovi_en1a/issues/46) | [Emre Sen](https://github.com/emresen12) |
 | [DMBS of the Application](https://github.com/Arquisoft/yovi_en1a/issues/14) | [Clara Fernández Pérez](https://github.com/megu-hub) |
-| [Fixed point documentation points](https://github.com/Arquisoft/yovi_en1a/issues/22) | [Olga Alonso Grela](https://github.com/uo288066), [Clara Fernández Pérez](https://github.com/megu-hub), [Emre Sen](https://github.com/emresen12) |
 | [Redesigned Startpage](https://github.com/Arquisoft/yovi_en1a/issues/43) | [Donato Giuliano](https://github.com/donatogiuliano) |
+| [Lobby UI](https://github.com/Arquisoft/yovi_en1a/issues/42) | [Olga Alonso Grela](https://github.com/uo288066) |
+| [Fixed point documentation points](https://github.com/Arquisoft/yovi_en1a/issues/22) | [Olga Alonso Grela](https://github.com/uo288066), [Clara Fernández Pérez](https://github.com/megu-hub), [Emre Sen](https://github.com/emresen12) |
 
 ---
 Made by [Olga Alonso Grela](https://github.com/uo288066)
