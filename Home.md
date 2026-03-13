@@ -8,7 +8,7 @@
 ### Sprint 1 (Version 0.1 Prototype, Deployment 2)
 - [02/03/2026 - Week 5](https://github.com/Arquisoft/yovi_en1a/wiki/Session-4)
 - [09/03/2026 - Week 6](https://github.com/Arquisoft/yovi_en1a/wiki/Session-5)
-- [13/03/2'26 - Pr-Release Reunion](https://github.com/Arquisoft/yovi_en1a/wiki/Reunion-before-second-Review)
+- [13/03/2026 - Pre-Release Reunion](https://github.com/Arquisoft/yovi_en1a/wiki/Reunion-before-second-Review)
 - [16/03/2026 - Version 0.1 Prototype Review]()
 ### Sprint 2 (Version 1.0 + Documentation 1.0, Final Deployment)
 - [23/03/2026 - Week 8]()
