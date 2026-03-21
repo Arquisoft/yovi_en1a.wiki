@@ -11,7 +11,7 @@
 # 📝 To-Do
 | **Task** | **Assigned To** |
 |:---------|:----------------|
-| [Store Gama Data and backend UI profile](https://github.com/Arquisoft/yovi_en1a/issues/60) (https://github.com/Arquisoft/yovi_en1a/issues/89) | [Donato Giuliano](https://github.com/donatogiuliano) |
+| [Store Gama Data](https://github.com/Arquisoft/yovi_en1a/issues/60) and [backend UI profile](https://github.com/Arquisoft/yovi_en1a/issues/89) | [Donato Giuliano](https://github.com/donatogiuliano) |
 | [Create bots for different strategies](https://github.com/Arquisoft/yovi_en1a/issues/95)| [Emre Sen](https://github.com/emresen12)| 
 | [UI User Profile](https://github.com/Arquisoft/yovi_en1a/issues/44)| [Clara Fernández Pérez](https://github.com/megu-hub) | 
 | [Variable Board Size UI](https://github.com/Arquisoft/yovi_en1a/issues/92) | [Marvin Kickel](https://github.com/m8rvin) |
