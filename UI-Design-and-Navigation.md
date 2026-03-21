@@ -24,7 +24,7 @@ The entry point of the application ensures secure user access:
 
 ### Game Lobby
 The Lobby acts as the main menu where players configure their session.
-- **Mode Selection**: Options for Player vs. Player or Player vs. Computer, with difficulty selection.
+- **Mode Selection**: Options for Player vs. Player or Player vs. Computer, with strategy and board size selection.
 - **User Widget**: Displays the current user’s avatar and provides a direct link to the Profile View.
 - **Friends List**: A side panel to view social connections.
 
