@@ -3,6 +3,7 @@ This page outlines the User Interface (UI) and navigation flow of the Game Y app
 
 ![IMG_0515](https://github.com/user-attachments/assets/c2f59621-2fd9-4bd1-9e8d-b6019f077d51)
 
+**Mobile Phone UI:**
 ![image](https://github.com/user-attachments/assets/78c0e011-887d-4c5e-a72a-80b297fde67b)
 
 ## Interface Overview
