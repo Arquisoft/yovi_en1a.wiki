@@ -23,7 +23,7 @@
 - [ADR: MongoDB as our DBMS](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-MongoDB-as-DBMS)
 - [ADR: Microsoft Azure as VM Host](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-Microsoft-Azure-as-VM-Host)
 ---
-## Guides
+## Technical Guides
 - [Basic info: MongoDB](https://github.com/Arquisoft/yovi_en1a/wiki/Guide:-MongoDB#important-mongodb-information)
 - [UI Design and Navigation](https://github.com/Arquisoft/yovi_en1a/wiki/UI-Design-and-Navigation)
 ### Bots
