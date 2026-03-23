@@ -10,7 +10,7 @@
 - [13/03/2026 - Pre-Release Reunion](https://github.com/Arquisoft/yovi_en1a/wiki/Reunion-before-second-Review)
 - [16/03/2026 - Version 0.1 Prototype Review](https://github.com/Arquisoft/yovi_en1a/wiki/Version-0.1-Prototype-Review)
 ## Sprint 2 (Version 1.0)
-- [23/03/2026 - Week 8]()
+- [23/03/2026 - Week 8](https://github.com/Arquisoft/yovi_en1a/wiki/Session-6)
 - [30/03/2026 - Week 9]()
 - [06/04/2026 - Version 1.0 Review]()
 ## Sprint 3 (Version 1.1)
