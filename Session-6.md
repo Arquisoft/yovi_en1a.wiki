@@ -15,6 +15,7 @@
 | [Documentation: Point 10](https://github.com/Arquisoft/yovi_en1a/issues/100)| [Clara Fernández Pérez](https://github.com/megu-hub) |
 | [Documentation: APIS](https://github.com/Arquisoft/yovi_en1a/issues/98) | [Clara Fernández Pérez](https://github.com/megu-hub) |
 | [Adapt webapp CSS for phone](https://github.com/Arquisoft/yovi_en1a/issues/103) | [Olga Alonso Grela](https://github.com/uo288066) |
+| [UI: Adjust variable board size](https://github.com/Arquisoft/yovi_en1a/issues/119) | [Marvin Kickel](https://github.com/m8rvin) |
 
 # ✅ Finished Tasks 
 | **Task** | **Assigned To** |
