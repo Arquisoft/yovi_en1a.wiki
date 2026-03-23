@@ -1,0 +1,36 @@
+## ⌚Date
+- **START:** 12:00 - Monday, 23/03/2026
+- **END:**   13:00 - Monday, 23/03/2026
+## 👥 Participants
+- [Olga Alonso Grela](https://github.com/uo288066)
+- [Clara Fernández Pérez](https://github.com/megu-hub)
+- [Emre Sen](https://github.com/emresen12)
+- [Donato Giuliano](https://github.com/donatogiuliano)
+- [Marvin Kickel](https://github.com/m8rvin)
+---
+# 📝 To-Do
+| **Task** | **Assigned To** |
+|:---------|:----------------|
+| [Show statistics from the database in the UI](https://github.com/Arquisoft/yovi_en1a/issues/115) | [Clara Fernández Pérez](https://github.com/megu-hub) |
+| [Documentation: Point 10](https://github.com/Arquisoft/yovi_en1a/issues/100)| [Clara Fernández Pérez](https://github.com/megu-hub) |
+
+# ✅ Finished Tasks 
+| **Task** | **Assigned To** |
+|:---------|:----------------|
+| [Variable Board Size UI](https://github.com/Arquisoft/yovi_en1a/issues/92) | [Marvin Kickel](https://github.com/m8rvin) |
+| [Create bots for different strategies and integrate them into the webapp](https://github.com/Arquisoft/yovi_en1a/issues/95)| [Emre Sen](https://github.com/emresen12)| 
+| [UI User Profile](https://github.com/Arquisoft/yovi_en1a/issues/44)| [Clara Fernández Pérez](https://github.com/megu-hub) | 
+| [Documentation Point 12](https://github.com/Arquisoft/yovi_en1a/issues/44)| [Clara Fernández Pérez](https://github.com/megu-hub) | 
+| [Store Gama Data and backend UI profile](https://github.com/Arquisoft/yovi_en1a/issues/60)| [Donato Giuliano](https://github.com/donatogiuliano) |
+
+# 📌 Decisions
+We discussed about:
+- What should the behavior of the application be when stopping the game to go to the profile? Should we allow to go back to the current game, or should be create a new game?
+  - Decision: ---
+- Consider Cucumber tests discussed in todays class. Should we change our current tests that use other technologies?
+  - Decision: We should change e2e tests to test our current application.
+- Discussed if the board sizes are ok: Right now is from 3-12.
+  - Decision: ---
+
+---
+Made by [Clara Fernández Pérez](https://github.com/megu-hub) 
