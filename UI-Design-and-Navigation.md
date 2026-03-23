@@ -10,7 +10,7 @@ This page outlines the User Interface (UI) and navigation flow of the Game Y app
 The application is divided into five primary views, designed to facilitate quick access to gameplay while providing robust user management.
 
 **Navigation**
-- **Authentication**: Users begin at the Log In or Sign Up screens.
+- **Authentication**: Users begin at the Log In screen, if they are not registered, they can go to the Sing Up page.
 - **Lobby**: The central hub of the game mode selection and social interaction.
 - **Profile**: A dedicated space for personal performance metrics.
 - **Game**: The active playing environment.
