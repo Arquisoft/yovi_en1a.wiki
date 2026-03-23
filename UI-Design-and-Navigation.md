@@ -43,7 +43,7 @@ The core gameplay screen utilizes a hexagonal grid layout.
 
 ---
 
-## Changes
+## Changes on the mockups
 **LOBBY**
 - The user can now choose between PvP and PvC. If the user selects PvC, they will be able to choose a strategy.
 - Added a slider to choose the board size independently of the game mode (this is only represented in the Phone App mockup).
