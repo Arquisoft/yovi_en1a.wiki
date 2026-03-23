@@ -28,11 +28,11 @@
 # 📌 Decisions
 We discussed about:
 - What should the behavior of the application be when stopping the game to go to the profile? Should we allow to go back to the current game, or should be create a new game?
-  - Decision: ---
+  - Decision: It's a nice feature to be able to go to the profile directly from a running game. You should be able to go back to the current game.
 - Consider Cucumber tests discussed in todays class. Should we change our current tests that use other technologies?
   - Decision: We should change e2e tests to test our current application.
 - Discussed if the board sizes are ok: Right now is from 3-12.
-  - Decision: ---
+  - Decision: Should be from 5-15.
 
 ---
 Made by [Clara Fernández Pérez](https://github.com/megu-hub) 
