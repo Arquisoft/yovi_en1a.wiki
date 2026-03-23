@@ -1,29 +1,57 @@
-# Minutes
-## Sprint 0 (Version 0.1)
-- [02/02/2026 - Week 1](https://github.com/Arquisoft/yovi_en1a/wiki/Session-1)
-- [09/02/2026 - Week 2](https://github.com/Arquisoft/yovi_en1a/wiki/Session-2)
-- [16/02/2026 - Week 3](https://github.com/Arquisoft/yovi_en1a/wiki/Session-3)
-- [23/02/2026 - Version 0.1 Review](https://github.com/Arquisoft/yovi_en1a/wiki/Version-0.1-Review)
-## Sprint 1 (Version 0.1 Prototype)
-- [02/03/2026 - Week 5](https://github.com/Arquisoft/yovi_en1a/wiki/Session-4)
-- [09/03/2026 - Week 6](https://github.com/Arquisoft/yovi_en1a/wiki/Session-5)
-- [13/03/2026 - Pre-Release Reunion](https://github.com/Arquisoft/yovi_en1a/wiki/Reunion-before-second-Review)
-- [16/03/2026 - Version 0.1 Prototype Review](https://github.com/Arquisoft/yovi_en1a/wiki/Version-0.1-Prototype-Review)
-## Sprint 2 (Version 1.0)
-- [23/03/2026 - Week 8](https://github.com/Arquisoft/yovi_en1a/wiki/Session-6)
-- [30/03/2026 - Week 9]()
-- [06/04/2026 - Version 1.0 Review]()
-## Sprint 3 (Version 1.1)
-- [23/03/2026 - Week 11]()
-- [30/03/2026 - Week 12]()
-- [06/04/2026 - Version 1.1 Review]()
+### [Project Home](https://github.com/Arquisoft/yovi_en1a/wiki)
+
 ---
-# Architectural Decision Record
-- [ADR: MongoDB as our DBMS](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-MongoDB-as-DBMS)
-- [ADR: Microsoft Azure as VM Host](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-Microsoft-Azure-as-VM-Host)
+
+### Meeting Minutes
+
+<details>
+  <summary><b>Sprint 0 (v0.1)</b></summary>
+
+  - [Week 1: 02/02](https://github.com/Arquisoft/yovi_en1a/wiki/Session-1)
+  - [Week 2: 09/02](https://github.com/Arquisoft/yovi_en1a/wiki/Session-2)
+  - [Week 3: 16/02](https://github.com/Arquisoft/yovi_en1a/wiki/Session-3)
+  - [v0.1 Review](https://github.com/Arquisoft/yovi_en1a/wiki/Version-0.1-Review)
+</details>
+
+<details open>
+  <summary><b>Sprint 1 (Prototype)</b></summary>
+
+  - [Week 5: 02/03](https://github.com/Arquisoft/yovi_en1a/wiki/Session-4)
+  - [Week 6: 09/03](https://github.com/Arquisoft/yovi_en1a/wiki/Session-5)
+  - [Pre-Release](https://github.com/Arquisoft/yovi_en1a/wiki/Reunion-before-second-Review)
+  - [Prototype Review](https://github.com/Arquisoft/yovi_en1a/wiki/Version-0.1-Prototype-Review)
+</details>
+
+<details>
+  <summary><b>Sprint 2 (v1.0)</b></summary>
+
+  - [Week 8: 23/03](https://github.com/Arquisoft/yovi_en1a/wiki/Session-6)
+  - [Week 9: 30/03](https://github.com/Arquisoft/yovi_en1a/wiki/Session-7)
+  - [v1.0 Review](https://github.com/Arquisoft/yovi_en1a/wiki/Version-1.0-Review)
+</details>
+
+<details>
+  <summary><b>Sprint 3 (v1.1)</b></summary>
+
+  - [Week 11: 23/03](https://github.com/Arquisoft/yovi_en1a/wiki/Session-8)
+  - [Week 12: 30/03](https://github.com/Arquisoft/yovi_en1a/wiki/Session-9)
+  - [v1.1 Review](https://github.com/Arquisoft/yovi_en1a/wiki/Version-1.1-Review)
+</details>
+
 ---
-## Guides
-- [Basic info: MongoDB](https://github.com/Arquisoft/yovi_en1a/wiki/Guide:-MongoDB#important-mongodb-information)
-- [UI Design and Navigation](https://github.com/Arquisoft/yovi_en1a/wiki/UI-Design-and-Navigation)
-### Bots
-- [Gamer Bot Ai Logic](https://github.com/Arquisoft/yovi_en1a/wiki/Guide:-GamerBot-Ai-Logic)
+
+### Architecture
+- [ADR: MongoDB](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-MongoDB-as-DBMS)
+- [ADR: Azure Host](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-Microsoft-Azure-as-VM-Host)
+
+---
+
+### Technical Guides
+- [Basic: MongoDB](https://github.com/Arquisoft/yovi_en1a/wiki/Guide:-MongoDB#important-mongodb-information)
+- [UI and Navigation](https://github.com/Arquisoft/yovi_en1a/wiki/UI-Design-and-Navigation)
+- [GamerBot Logic](https://github.com/Arquisoft/yovi_en1a/wiki/Guide:-GamerBot-Ai-Logic)
+
+---
+<p align="center">
+  <img src="https://img.shields.io/badge/yovi-en1a-000000?style=flat-square" />
+</p>
