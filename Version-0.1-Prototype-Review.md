@@ -25,6 +25,11 @@
 | [Basic React UI for the game](https://github.com/Arquisoft/yovi_en1a/issues/20) | [Emre Sen](https://github.com/emresen12) |
 | [Improve Bot logic in the game](https://github.com/Arquisoft/yovi_en1a/issues/21) | [Olga Alonso Grela](https://github.com/uo288066) |
 | [Fix documentation](https://github.com/Arquisoft/yovi_en1a/issues/22) | [Clara Fernández Pérez](https://github.com/megu-hub), [Olga Alonso Grela](https://github.com/uo288066), [Emre Sen](https://github.com/emresen12) |
+| [Implemented an In-Memory Scoreboard, a winning animation and improved win condition stability](https://github.com/Arquisoft/yovi_en1a/issues/59) | [Marvin Kickel](https://github.com/m8rvin) |
+| [Add selection of difficulty to the lobby UI](https://github.com/Arquisoft/yovi_en1a/issues/61) | [Marvin Kickel](https://github.com/m8rvin) |
+| [Documentation Point 08](https://github.com/Arquisoft/yovi_en1a/issues/71) | [Marvin Kickel](https://github.com/m8rvin) |
+| [Bug: Undo Button](https://github.com/Arquisoft/yovi_en1a/issues/79) | [Marvin Kickel](https://github.com/m8rvin) |
+
 
 # 📌 Decisions
 * API requests will be linked to the user
