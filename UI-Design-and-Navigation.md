@@ -40,3 +40,13 @@ The core gameplay screen utilizes a hexagonal grid layout.
 - **Scoring Logic**: 1 point per piece, with potential bonuses for connecting sides.
 - **End Turn Mechanism**: Players must manually click ‘End Turn’, allowing them to reconsider piece placement before finalizing their move.
 - **Social**: Integrated chat box.
+
+---
+
+## Changes
+**LOBBY**
+- The user can now choose between PvP and PvC. If the user selects PvC, they will be able to choose a strategy.
+- Added a slider to choose the board size independently of the game mode (this is only represented in the Phone App mockup).
+
+**GAME**
+- We added an 'UNDO' button, to allow the player to go back to the last turn and play it again.
