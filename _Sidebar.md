@@ -24,5 +24,6 @@
 ---
 ## Guides
 - [Basic info: MongoDB](https://github.com/Arquisoft/yovi_en1a/wiki/Guide:-MongoDB#important-mongodb-information)
-- [Gamer Bot Ai Logic](https://github.com/Arquisoft/yovi_en1a/wiki/Guide:-GamerBot-Ai-Logic)
 - [UI Design and Navigation](https://github.com/Arquisoft/yovi_en1a/wiki/UI-Design-and-Navigation)
+### Bots
+- [Gamer Bot Ai Logic](https://github.com/Arquisoft/yovi_en1a/wiki/Guide:-GamerBot-Ai-Logic)
