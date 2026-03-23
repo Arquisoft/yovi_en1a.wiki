@@ -80,6 +80,7 @@
 ###  Development Guides
 - [MongoDB Basic Info](https://github.com/Arquisoft/yovi_en1a/wiki/Guide:-MongoDB#important-mongodb-information)
 - [UI Design & Navigation](https://github.com/Arquisoft/yovi_en1a/wiki/UI-Design-and-Navigation)
+- [JSON-Web-Token-(JWT) in Game-Y](https://github.com/Arquisoft/yovi_en1a/wiki/JSON-Web-Token-(JWT)-in-Game-Y)
 
 ### Bots
 - [Gamer Bot AI Logic](https://github.com/Arquisoft/yovi_en1a/wiki/Guide:-GamerBot-Ai-Logic)
