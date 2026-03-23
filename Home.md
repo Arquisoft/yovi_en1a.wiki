@@ -1,11 +1,3 @@
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Project-yovi_en1a-blue?style=for-the-badge&logo=github" />
-  <img src="https://img.shields.io/badge/Status-In_Development-green?style=for-the-badge" />
-</p>
-
----
-
 ## Meeting Minutes & Sprints
 *Click a sprint heading to expand the session logs.*
 
