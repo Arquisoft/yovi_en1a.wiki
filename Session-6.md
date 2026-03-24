@@ -18,7 +18,8 @@
 | [UI: Adjust variable board size](https://github.com/Arquisoft/yovi_en1a/issues/119) | [Marvin Kickel](https://github.com/m8rvin) |
 | [Bug: Failed to create game: boardSize must be an integer between 2 and 11](https://github.com/Arquisoft/yovi_en1a/issues/120) | [Marvin Kickel](https://github.com/m8rvin) |
 | [Documentation: Point 11](https://github.com/Arquisoft/yovi_en1a/issues/101) | [Marvin Kickel](https://github.com/m8rvin) |
-
+| [Add Arquitectural Decision Record for JWT](https://github.com/Arquisoft/yovi_en1a/issues/121) | [Donato Giuliano](https://github.com/donatogiuliano)|
+| [Cucumber e2e tests](https://github.com/Arquisoft/yovi_en1a/issues/118) | [Donato Giuliano](https://github.com/donatogiuliano)|
 
 # ✅ Finished Tasks 
 | **Task** | **Assigned To** |
