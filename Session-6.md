@@ -20,6 +20,8 @@
 | [Documentation: Point 11](https://github.com/Arquisoft/yovi_en1a/issues/101) | [Marvin Kickel](https://github.com/m8rvin) |
 | [Add Arquitectural Decision Record for JWT](https://github.com/Arquisoft/yovi_en1a/issues/121) | [Donato Giuliano](https://github.com/donatogiuliano)|
 | [Cucumber e2e tests](https://github.com/Arquisoft/yovi_en1a/issues/118) | [Donato Giuliano](https://github.com/donatogiuliano)|
+| [Add a How To Play? section](https://github.com/Arquisoft/yovi_en1a/issues/96) | [Emre Sen](https://github.com/emresen12)|
+| [Improvement: Lobby UI](https://github.com/Arquisoft/yovi_en1a/issues/116) | [Emre Sen](https://github.com/emresen12)|
 
 # ✅ Finished Tasks 
 | **Task** | **Assigned To** |
