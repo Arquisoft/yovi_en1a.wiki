@@ -2,29 +2,28 @@
 Accepted
 
 ## Context
-Game Y requires a secure authentication method and a flexible database. We need to identify users across microservices (users-service and gameyapi) and store evolving player data without the rigidity of traditional SQL.
+Game Y uses a microservices architecture (users-service and gameyapi). We need a secure, stateless way to share user identity across these services without forcing every API call to query a central database for session validation.
 
 ## Decision
-1. Authentication: JSON Web Tokens (JWT)
-We will use JWT for secure authentication.
-  - Flow: The users-service generates a token containing user claims (userId, username). Other services verify this token locally using a shared JWT_SECRET.
-  - Security: Secrets are stored in .env files locally (git-ignored) and GitHub Secrets for production.
+We will use JSON Web Tokens (JWT) for secure authentication.
+  - Flow: Upon login, the users-service generates a signed token containing userId and username.
+  - Secret Management: We use .env files for local development and GitHub Secrets for production to ensure the JWT_SECRET is never committed to version control.
+  - Validation: Consumer services (like gameyapi) extract and verify the token using a shared JWT_SECRET to identify the player.
 
-2. Database: MongoDB
-We will use MongoDB as our primary DBMS.
-  - Model: A document-oriented approach (BSON/JSON) that matches our JavaScript backend.
-  - Storage: Game sessions and player profiles will be stored as self-contained documents.
+## Alternatives
+- Session-based Authentication: Requires a centralized store (like Redis) to check session validity on every request. This introduces higher latency and a single point of failure.
+- Opaque Tokens: The client receives a random string, but the resource server must still call the authentication service to "exchange" that string for user data, increasing network traffic.
 
 ## Consequences
 ### Positive
-- Independence: Services verify users without querying a central session database.
-- Agility: MongoDB’s flexible schema allows for rapid changes to game entities.
-- Simplicity: Using JSON for both tokens and data storage creates a unified development experience.
+- Performance: Services verify users locally, reducing network latency and database load.
+- Decoupling: The gameyapi does not need a direct connection to the user database to verify identity.
+- Scalability: Stateless tokens make it easier to scale microservices horizontally.
 
 ### Negative
-- Skill Gap: The team requires time to transition from MySQL to NoSQL patterns.
-- Stateless Limits: Standard JWTs cannot be easily revoked before they expire (2h).
-- Secret Risk: Security depends entirely on the protection of the JWT_SECRET.
+- Security Risk: If the JWT_SECRET is compromised, an attacker can impersonate any user
+- Revocation: Tokens remain valid until expiration (2 hours); there is no built-in way to "force logout" a specific token instantly.
+- Payload Size: All necessary user data must fit in the token, which is sent with every request.
 
 ## Verification
-The flow is verified when a user logs in, plays a game, and the resulting game document in MongoDB correctly references the userId extracted from the JWT
+Verification is successful when a user logs in via users-service and the resulting token is successfully used by gameyapi to attribute a game session to the correct userId.
