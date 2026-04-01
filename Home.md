@@ -69,7 +69,7 @@
 
 * **Database:** [ADR: MongoDB as our DBMS](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-MongoDB-as-DBMS)
 * **Hosting:** [ADR: Microsoft Azure as VM Host](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-Microsoft-Azure-as-VM-Host)
-
+* **Authentication: **  [ADR: JWT](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-JWT)
 ---
 
 ## Technical Resource Center
