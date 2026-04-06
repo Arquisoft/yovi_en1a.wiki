@@ -14,6 +14,7 @@
 | Update presentation | [Olga Alonso Grela](https://github.com/uo288066) |
 | [Show statistics from the database in the UI](https://github.com/Arquisoft/yovi_en1a/issues/115) | [Clara Fernández Pérez](https://github.com/megu-hub) |
 | [Cucumber e2e tests](https://github.com/Arquisoft/yovi_en1a/issues/118) | [Donato Giuliano](https://github.com/donatogiuliano)|
+| Deploy Documentation and Application | **Everyone** |
 
 # ✅ Finished Tasks 
 | **Task** | **Assigned To** |
