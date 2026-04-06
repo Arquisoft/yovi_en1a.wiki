@@ -27,6 +27,7 @@
 | [Add Arquitectural Decision Record for JWT](https://github.com/Arquisoft/yovi_en1a/issues/121) | [Donato Giuliano](https://github.com/donatogiuliano), [Clara Fernández Pérez](https://github.com/megu-hub)|
 
 # 📌 Decisions
+- We need to have a meeting before the Sprint Review to deploy the application and verify that everything is correct.
 
 ---
 Made by [Olga Alonso Grela](https://github.com/uo288066)
