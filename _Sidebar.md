@@ -49,6 +49,7 @@
 ### Technical Guides
 - [Basic: MongoDB](https://github.com/Arquisoft/yovi_en1a/wiki/Guide:-MongoDB#important-mongodb-information)
 - [UI and Navigation](https://github.com/Arquisoft/yovi_en1a/wiki/UI-Design-and-Navigation)
+- [JSON-Web-Token-(JWT) in Game-Y](https://github.com/Arquisoft/yovi_en1a/wiki/JSON-Web-Token-(JWT)-in-Game-Y)
 - [GamerBot Logic](https://github.com/Arquisoft/yovi_en1a/wiki/Guide:-GamerBot-Ai-Logic)
 
 ---
