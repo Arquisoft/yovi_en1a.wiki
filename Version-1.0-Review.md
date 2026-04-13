@@ -1,6 +1,6 @@
 ## ⌚Date
 - **START:** 12:24 - Monday, 13/04/2026
-- **END:**   13: - Monday, 13/04/2026
+- **END:**   13:02 - Monday, 13/04/2026
 ## 👥 Participants
 - [Olga Alonso Grela](https://github.com/uo288066)
 - [Clara Fernández Pérez](https://github.com/megu-hub)
@@ -26,9 +26,4 @@
 |[Documentation: Add gameyapi service to documentation](https://github.com/Arquisoft/yovi_en1a/issues/87)| [Marvin Kickel](https://github.com/m8rvin) |
 |Deploy Documentation and Application|[Clara Fernández Pérez](https://github.com/megu-hub), [Olga Alonso Grela](https://github.com/uo288066),[Donato Giuliano](https://github.com/donatogiuliano)|
 
-
-
-# 📌 Decisions
-* 
----
 Made by [Emre Sen](https://github.com/emresen12)
