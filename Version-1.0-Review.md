@@ -14,7 +14,7 @@
 | []()| [Donato Giuliano](https://github.com/donatogiuliano) |
 | [UI: Add International Language Support](https://github.com/Arquisoft/yovi_en1a/issues/142)| [Emre Sen](https://github.com/emresen12)| 
 | [Create a difficult bot](https://github.com/Arquisoft/yovi_en1a/issues/140)|[Marvin Kickel](https://github.com/m8rvin) || 
-| []() | [Olga Alonso Grela](https://github.com/uo288066) |
+| [UI:Profile Avatars](https://github.com/Arquisoft/yovi_en1a/issues/148) | [Olga Alonso Grela](https://github.com/uo288066) |
 
 # ✅ Finished Tasks 
 | **Task** | **Assigned To** |
