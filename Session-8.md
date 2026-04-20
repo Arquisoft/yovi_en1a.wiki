@@ -20,5 +20,9 @@
 | [Change Profile Avatar](https://github.com/Arquisoft/yovi_en1a/pull/149) | [Olga Alonso Grela](https://github.com/uo288066) |
 | [Swagger API Documentation](https://github.com/Arquisoft/yovi_en1a/pull/145) | [Marvin Kickel](https://github.com/m8rvin) |
 
+## Optional Points
+- We should implement another gamemode: 
+  - **Why Not**: The first player that connects the three edges loses.
+  - **Fortune Y**: Before each move, a dice or a coin is used to choose who will be the next player.
 ---
 Made by [Olga Alonso Grela](https://github.com/uo288066)
