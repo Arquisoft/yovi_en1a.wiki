@@ -1,0 +1,22 @@
+## ⌚Date
+- **START:** 11: - Monday, 20/04/2026
+- **END:**   12: - Monday, 20/04/2026
+## 👥 Participants
+- [Olga Alonso Grela](https://github.com/uo288066)
+- [Clara Fernández Pérez](https://github.com/megu-hub)
+- [Emre Sen](https://github.com/emresen12)
+
+---
+# 📝 To-Do
+| **Task** | **Assigned To** |
+|:---------|:----------------|
+| [Usability Tests](https://github.com/Arquisoft/yovi_en1a/issues/143) | [Olga Alonso Grela](https://github.com/uo288066) |
+
+# ✅ Finished Tasks 
+| **Task** | **Assigned To** |
+|:---------|:----------------|
+| [Change Profile Avatar](https://github.com/Arquisoft/yovi_en1a/pull/149) | [Olga Alonso Grela](https://github.com/uo288066) |
+| [Swagger API Documentation](https://github.com/Arquisoft/yovi_en1a/pull/145) | [Marvin Kickel](https://github.com/m8rvin) |
+
+---
+Made by [Olga Alonso Grela](https://github.com/uo288066)
