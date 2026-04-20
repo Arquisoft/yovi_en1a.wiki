@@ -59,9 +59,8 @@
 
 | Date | Event | Documentation |
 | :--- | :--- | :--- |
-| 23/03 | Week 11 | 📄 [Session 8](https://github.com/Arquisoft/yovi_en1a/wiki/Session-8) |
-| 06/04 | Week 12 | 📄 [Session 9](https://github.com/Arquisoft/yovi_en1a/wiki/Session-9) |
-| 13/04 | **Week 13** | 🚩 [Final Review](https://github.com/Arquisoft/yovi_en1a/wiki/Final-Review) |
+| 20/04 | Week 11 | 📄 [Session 8](https://github.com/Arquisoft/yovi_en1a/wiki/Session-8) |
+| 27/04 | Week 12 | 📄 [Session 9](https://github.com/Arquisoft/yovi_en1a/wiki/Session-9) |
 </details>
 
 ---
