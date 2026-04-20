@@ -13,7 +13,7 @@
   - [v0.1 Review](https://github.com/Arquisoft/yovi_en1a/wiki/Version-0.1-Review)
 </details>
 
-<details open>
+<details>
   <summary><b>Sprint 1 (Prototype)</b></summary>
 
   - [Week 5: 02/03](https://github.com/Arquisoft/yovi_en1a/wiki/Session-4)
@@ -35,7 +35,6 @@
 
   - [Week 11: 23/03](https://github.com/Arquisoft/yovi_en1a/wiki/Session-8)
   - [Week 12: 30/03](https://github.com/Arquisoft/yovi_en1a/wiki/Session-9)
-  - [Final Review](https://github.com/Arquisoft/yovi_en1a/wiki/Final-Review)
 </details>
 
 ---
