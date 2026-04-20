@@ -11,6 +11,7 @@
 | **Task** | **Assigned To** |
 |:---------|:----------------|
 | [Usability Tests](https://github.com/Arquisoft/yovi_en1a/issues/143) | [Olga Alonso Grela](https://github.com/uo288066) |
+| [Monitoring and Profiling](https://github.com/Arquisoft/yovi_en1a/issues/154) | [Clara Fernández Pérez](https://github.com/megu-hub) |
 
 # ✅ Finished Tasks 
 | **Task** | **Assigned To** |
