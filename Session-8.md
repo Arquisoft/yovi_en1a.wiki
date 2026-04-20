@@ -1,5 +1,5 @@
 ## ⌚Date
-- **START:** 11: - Monday, 20/04/2026
+- **START:** 11:53 - Monday, 20/04/2026
 - **END:**   12: - Monday, 20/04/2026
 ## 👥 Participants
 - [Olga Alonso Grela](https://github.com/uo288066)
@@ -13,6 +13,7 @@
 | [Usability Tests](https://github.com/Arquisoft/yovi_en1a/issues/143) | [Olga Alonso Grela](https://github.com/uo288066) |
 | [Monitoring and Profiling](https://github.com/Arquisoft/yovi_en1a/issues/154) | [Clara Fernández Pérez](https://github.com/megu-hub) |
 | [Load Tests](https://github.com/Arquisoft/yovi_en1a/issues/128) | [Clara Fernández Pérez](https://github.com/megu-hub) |
+| [Gamemodes](https://github.com/Arquisoft/yovi_en1a/issues/156) | [Emre Sen](https://github.com/emresen12) |
 
 # ✅ Finished Tasks 
 | **Task** | **Assigned To** |
@@ -22,7 +23,9 @@
 
 ## Optional Points
 - We should implement another gamemode: 
-  - **Why Not**: The first player that connects the three edges loses.
+  - **WhY Not**: The first player that connects the three edges loses.
   - **Fortune Y**: Before each move, a dice or a coin is used to choose who will be the next player.
+  - **Master Y**: The same rules as in standard Y, but each player places two pieces by turn.
+
 ---
 Made by [Olga Alonso Grela](https://github.com/uo288066)
