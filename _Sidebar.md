@@ -35,7 +35,7 @@
 
   - [Week 11: 23/03](https://github.com/Arquisoft/yovi_en1a/wiki/Session-8)
   - [Week 12: 30/03](https://github.com/Arquisoft/yovi_en1a/wiki/Session-9)
-  - [v1.1 Review](https://github.com/Arquisoft/yovi_en1a/wiki/Version-1.1-Review)
+  - [Final Review](https://github.com/Arquisoft/yovi_en1a/wiki/Final-Review)
 </details>
 
 ---
