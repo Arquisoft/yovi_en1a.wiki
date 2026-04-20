@@ -86,7 +86,7 @@
 
 ### Bots
 - [Easy Level Bot AI Logic](https://github.com/Arquisoft/yovi_en1a/wiki/Easy-Level-Bot-AI-Logic)
-- [Medium Level AI Logic](https://github.com/Arquisoft/yovi_en1a/wiki/Guide:-GamerBot-Ai-Logic)
+- [Medium Level Bot AI Logic](https://github.com/Arquisoft/yovi_en1a/wiki/Guide:-GamerBot-Ai-Logic)
 
 ---
 <p align="right">Last Updated: 01/04/2026</p>
