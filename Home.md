@@ -18,7 +18,7 @@
 ## Meeting Minutes & Sprints
 *Click a sprint heading to expand the session logs.*
 
-<details open>
+<details>
 <summary><b>Sprint 0: Foundation (v0.1)</b></summary>
 <br>
 
