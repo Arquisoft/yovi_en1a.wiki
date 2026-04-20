@@ -27,7 +27,7 @@
 | 02/02 | Week 1 | 📄 [Session 1](https://github.com/Arquisoft/yovi_en1a/wiki/Session-1) |
 | 09/02 | Week 2 | 📄 [Session 2](https://github.com/Arquisoft/yovi_en1a/wiki/Session-2) |
 | 16/02 | Week 3 | 📄 [Session 3](https://github.com/Arquisoft/yovi_en1a/wiki/Session-3) |
-| 23/02 | **Milestone** | 🚩 [v0.1 Review](https://github.com/Arquisoft/yovi_en1a/wiki/Version-0.1-Review) |
+| 23/02 | **Week 4** | 🚩 [v0.1 Review](https://github.com/Arquisoft/yovi_en1a/wiki/Version-0.1-Review) |
 </details>
 
 <details>
@@ -39,7 +39,7 @@
 | 02/03 | Week 5 | 📄 [Session 4](https://github.com/Arquisoft/yovi_en1a/wiki/Session-4) |
 | 09/03 | Week 6 | 📄 [Session 5](https://github.com/Arquisoft/yovi_en1a/wiki/Session-5) |
 | 13/03 | Pre-Release | 📄 [Reunion](https://github.com/Arquisoft/yovi_en1a/wiki/Reunion-before-second-Review) |
-| 16/03 | **Milestone** | 🚩 [Prototype Review](https://github.com/Arquisoft/yovi_en1a/wiki/Version-0.1-Prototype-Review) |
+| 16/03 | **Week 7** | 🚩 [Prototype Review](https://github.com/Arquisoft/yovi_en1a/wiki/Version-0.1-Prototype-Review) |
 </details>
 
 <details>
@@ -50,7 +50,7 @@
 | :--- | :--- | :--- |
 | 23/03 | Week 8 | 📄 [Session 6](https://github.com/Arquisoft/yovi_en1a/wiki/Session-6) |
 | 06/04 | Week 9 | 📄 [Session 7](https://github.com/Arquisoft/yovi_en1a/wiki/Session-7) |
-| 13/04 | Week 10 | 🚩 [Version 1.0 Review](https://github.com/Arquisoft/yovi_en1a/wiki/Version-1.0-Review) |
+| 13/04 | **Week 10** | 🚩 [Version 1.0 Review](https://github.com/Arquisoft/yovi_en1a/wiki/Version-1.0-Review) |
 </details>
 
 <details>
@@ -61,7 +61,7 @@
 | :--- | :--- | :--- |
 | 23/03 | Week 11 | 📄 [Session 8](https://github.com/Arquisoft/yovi_en1a/wiki/Session-8) |
 | 06/04 | Week 12 | 📄 [Session 9](https://github.com/Arquisoft/yovi_en1a/wiki/Session-9) |
-| 13/04 | Week 13 | 🚩 [Final Review](https://github.com/Arquisoft/yovi_en1a/wiki/Final-Review) |
+| 13/04 | **Week 13** | 🚩 [Final Review](https://github.com/Arquisoft/yovi_en1a/wiki/Final-Review) |
 </details>
 
 ---
