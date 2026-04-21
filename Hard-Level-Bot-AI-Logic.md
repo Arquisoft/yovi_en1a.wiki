@@ -1,4 +1,4 @@
-# Easy Level Bot AI Logic
+# Hard Level Bot AI Logic
 
 This page explains how the easy_level_bot makes decisions. Instead of the deep "Minimax" strategy used by advanced AIs, this bot uses a simpler, faster Greedy Approach and a custom Scoring System.
 
