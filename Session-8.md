@@ -15,7 +15,7 @@
 | [Load Tests](https://github.com/Arquisoft/yovi_en1a/issues/128) | [Clara Fernández Pérez](https://github.com/megu-hub) |
 | [Gamemodes](https://github.com/Arquisoft/yovi_en1a/issues/156) | [Emre Sen](https://github.com/emresen12) |
 | [Create a difficult bot](https://github.com/Arquisoft/yovi_en1a/issues/140)|[Marvin Kickel](https://github.com/m8rvin) |
-| Separate E2E Tests | [Donato Giuliano](https://github.com/donatogiuliano) |
+| [Separate E2E Tests](https://github.com/Arquisoft/yovi_en1a/issues/139) | [Donato Giuliano](https://github.com/donatogiuliano) |
 
 # ✅ Finished Tasks 
 | **Task** | **Assigned To** |
