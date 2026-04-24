@@ -48,6 +48,7 @@
 - [ADR: i18n](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-i18n-for-Internationalization)
 - [ADR: Cucumber](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-Cucumber-for-End‐to‐End-Testing)
 - [ADR: Playwright](https://github.com/Arquisoft/yovi_en1a/wiki/ADR%3A-Playwright-for-Browser-Automation-and-UI-Testing)
+- [ADR: API REST - gameyapi](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-gameyapi-as-Node.js-REST-API-Service)
 ---
 
 ### Technical Guides
