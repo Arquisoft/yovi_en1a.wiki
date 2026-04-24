@@ -1,5 +1,3 @@
-# ADR: Gatling as Load Testing Tool
-
 ## Status
 Accepted
 
