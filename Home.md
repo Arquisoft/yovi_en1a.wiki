@@ -72,6 +72,13 @@
 * **Database:** [ADR: MongoDB as our DBMS](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-MongoDB-as-DBMS)
 * **Hosting:** [ADR: Microsoft Azure as VM Host](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-Microsoft-Azure-as-VM-Host)
 * **Authentication:**  [ADR: JWT](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-JWT)
+* **Tests:** 
+  - **Load:** [ADR: Gatling](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-Gatling-as-Load-Testing-Tool)
+  - **EndToEnd:**  [ADR: Cucumber](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-Cucumber-for-End‐to‐End-Testing)
+  - **UI Testing:** [ADR: Playwright](https://github.com/Arquisoft/yovi_en1a/wiki/ADR%3A-Playwright-for-Browser-Automation-and-UI-Testing)
+* **Password encryption:** [ADR: bcrypt](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-bcrypt-as-Password-Hashing-Library)
+* **Internationalization:** [ADR: i18n](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-i18n-for-Internationalization)
+
 ---
 
 ## Technical Resource Center
