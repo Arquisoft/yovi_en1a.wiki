@@ -78,7 +78,7 @@
   - **UI Testing:** [ADR: Playwright](https://github.com/Arquisoft/yovi_en1a/wiki/ADR%3A-Playwright-for-Browser-Automation-and-UI-Testing)
 * **Password encryption:** [ADR: bcrypt](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-bcrypt-as-Password-Hashing-Library)
 * **Internationalization:** [ADR: i18n](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-i18n-for-Internationalization)
-
+* **API REST:** [ADR: gameyapi](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-gameyapi-as-Node.js-REST-API-Service)
 ---
 
 ## Technical Resource Center
