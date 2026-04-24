@@ -43,6 +43,7 @@
 - [ADR: MongoDB](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-MongoDB-as-DBMS)
 - [ADR: Azure Host](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-Microsoft-Azure-as-VM-Host)
 - [ADR: JWT](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-JWT)
+- [ADR: Gatling](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-Gatling-as-Load-Testing-Tool)
 ---
 
 ### Technical Guides
