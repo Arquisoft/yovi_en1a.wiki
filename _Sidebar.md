@@ -46,6 +46,8 @@
 - [ADR: Gatling](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-Gatling-as-Load-Testing-Tool)
 - [ADR: bcrypt](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-bcrypt-as-Password-Hashing-Library)
 - [ADR: i18n](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-i18n-for-Internationalization)
+- [ADR: Cucumber](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-Cucumber-for-End‐to‐End-Testing)
+- [ADR: Playwright](https://github.com/Arquisoft/yovi_en1a/wiki/ADR%3A-Playwright-for-Browser-Automation-and-UI-Testing)
 ---
 
 ### Technical Guides
