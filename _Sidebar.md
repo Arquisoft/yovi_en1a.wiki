@@ -45,6 +45,7 @@
 - [ADR: JWT](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-JWT)
 - [ADR: Gatling](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-Gatling-as-Load-Testing-Tool)
 - [ADR: bcrypt](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-bcrypt-as-Password-Hashing-Library)
+- [ADR: i18n](https://github.com/Arquisoft/yovi_en1a/wiki/ADR:-i18n-for-Internationalization)
 ---
 
 ### Technical Guides
