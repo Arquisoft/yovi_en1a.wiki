@@ -11,9 +11,9 @@ The bot doesn't evaluate every single possible future like Minimax. Instead, it 
 * **Time-Based Thinking:** Instead of looking a fixed number of moves ahead, the bot is given exactly 4.8 seconds to think. It runs as many simulations as possible in that time limit.
 * **The UCB Formula (Smart Exploration):** When deciding which moves to simulate, the bot uses a mathematical formula (Upper Confidence Bound). This balances two things:
 
-Exploitation: Playing moves that already have a high win rate.
+    * Exploitation: Playing moves that already have a high win rate.
 
-Exploration: Trying out new moves that haven't been tested enough yet.
+    * Exploration: Trying out new moves that haven't been tested enough yet.
 
 * **Playing out the Future (Simulation):** Once it picks a path, the bot rapidly fills up the rest of the board to see who wins.
 
