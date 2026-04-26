@@ -1,36 +1,46 @@
 # Hard Level Bot AI Logic
 
-This page explains how the easy_level_bot makes decisions. Instead of the deep "Minimax" strategy used by advanced AIs, this bot uses a simpler, faster Greedy Approach and a custom Scoring System.
+This page explains how the EvilBot makes decisions. Instead of Minimax, this bot uses a powerful algorithm called Monte Carlo Tree Search (MCTS) combined with a custom heuristic bias to navigate the Game of Y.
 
 ---
 
-## 1. How the Bot Thinks (Greedy Approach)
+## 1. How the Bot Thinks (MCTS)
 
-The bot doesn't move entirely at random, but it also doesn't plan far into the future. It only evaluates the present moment.
+The bot doesn't evaluate every single possible future like Minimax. Instead, it plays thousands of rapid, simulated games in its head to figure out which moves lead to a win most often.
 
-* **Only One Step Ahead (Depth 1)** The bot simulates only one move into the future. It does not calculate future turns or how the opponent will respond.
-* **Immediate Reward:** It tests all possible empty cells on the board and picks the move that gives the highest score for that exact moment.
-* **Tie-Breaker (Randomness):** If multiple moves yield the same highest score, the bot randomly selects one from this list of "best moves" to avoid being completely predictable (IndexedRandom).
+* **Time-Based Thinking:** Instead of looking a fixed number of moves ahead, the bot is given exactly 4.8 seconds to think. It runs as many simulations as possible in that time limit.
+* **The UCB Formula (Smart Exploration):** When deciding which moves to simulate, the bot uses a mathematical formula (Upper Confidence Bound). This balances two things:
+
+Exploitation: Playing moves that already have a high win rate.
+
+Exploration: Trying out new moves that haven't been tested enough yet.
+
+* **Playing out the Future (Simulation):** Once it picks a path, the bot rapidly fills up the rest of the board to see who wins.
+
+* **Learning (Backpropagation):** After a simulated game ends, the bot traces its steps back and records whether that specific path resulted in a win or a loss, updating its statistics.
 
 ---
 
 ## 2. How the Bot Scores a Move
-Because the bot can only see 1 move ahead, it uses a Score (Heuristic) system to evaluate the current state of the board and figure out who is winning.
-### A. Connecting Pieces (Clustering)
-In the Game of Y, pieces are stronger when they are grouped together.
-* The bot looks at the 6 neighbors around every piece.
-* If a piece touches another piece of the same color, it gets **+150 points**.
+Unlike Minimax, MCTS doesn't need a complex scoring system to evaluate half-finished boards—it plays until the game is actually over. However, to make the random simulations smarter, EvilBot uses a Heuristic Bias to prioritize good cells while filling the board.
+### A. Touching the Sides
+The bot knows that edges are valuable for winning.
 
-### B. Touching the Sides
-The goal of the game is to connect all three sides of the triangle.
-* **Side A, B, or C:** If a piece touches a side, it gets **+1000 points**.
-* This encourages the bot to build paths that reach the edges.
+* If an empty cell touches Side A, B, or C, it gets +50 points for each side it touches.
 
-### C. Defense (Blocking the Player)
-This easy-level bot is quite aggressive when it comes to stopping the opponent. 
-* The bot calculates not only its own pieces but also how good your potential moves would be for you.
-* It gives **blocking moves** a higher priority (1.2x more value).
-* **Result:** Because of this penalty mechanism in the scoring system, the bot might prefer to block you from making a critical move rather than building its own path.
+### B. Connectivity (Neighbors)
+Pieces are stronger when they have many options to connect.
+
+*The bot counts how many valid neighboring cells an empty spot has.
+
+*It gets +5 points for every connected neighbor.
+
+### C. The "Biased" Playout
+During the simulation phase, instead of placing pieces completely randomly, the bot sorts the remaining empty cells based on the heuristic scores above.
+
+*Result: The bot heavily prefers to simulate futures where players fight over the edges and highly connected central spots, rather than wasting time playing in useless corners.
+
+*At the very end of the simulation, it runs a fast pathfinding check (has_path) to see if the player successfully connected all three sides.
 
 ---
 
@@ -38,6 +48,8 @@ This easy-level bot is quite aggressive when it comes to stopping the opponent.
 
 | Component | Logic |
 | :--- | :--- |
-| **Search Depth** | Only 1 Turn |
-| **Decision Mechanism** | Calculates the score (evaluate_board). If a new best score is found, the list resets. If there's a tie, the move is added to the list and one is chosen randomly. |
-| **Virtual Board** | The bot uses `board.clone()` to test moves without changing the real game. |
+| **Search Limit** | Time-based: Exactly 4.8 seconds (4800 ms) per turn. |
+| **Memory / Tree Size** | The bot remembers up to 300,000 board states (nodes) in a single turn to optimize speed. |
+| **Win Condition** | Evaluates a true win state at the end of every simulation (connecting Side A, B, and C). |
+| **Selection Strategy** | Uses the UCB1 algorithm with an exploration constant of 1.414. |
+| **Final Move Choice** | Picks the move that was visited the most during the 4.8 seconds of simulation, as this represents the most reliable path to victory. |
