@@ -38,9 +38,9 @@ Pieces are stronger when they have many options to connect.
 ### C. The "Biased" Playout
 During the simulation phase, instead of placing pieces completely randomly, the bot sorts the remaining empty cells based on the heuristic scores above.
 
-*Result: The bot heavily prefers to simulate futures where players fight over the edges and highly connected central spots, rather than wasting time playing in useless corners.
+* Result: The bot heavily prefers to simulate futures where players fight over the edges and highly connected central spots, rather than wasting time playing in useless corners.
 
-*At the very end of the simulation, it runs a fast pathfinding check (has_path) to see if the player successfully connected all three sides.
+* At the very end of the simulation, it runs a fast pathfinding check (has_path) to see if the player successfully connected all three sides.
 
 ---
 
