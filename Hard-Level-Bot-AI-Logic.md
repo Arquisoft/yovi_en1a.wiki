@@ -31,9 +31,9 @@ The bot knows that edges are valuable for winning.
 ### B. Connectivity (Neighbors)
 Pieces are stronger when they have many options to connect.
 
-*The bot counts how many valid neighboring cells an empty spot has.
+* The bot counts how many valid neighboring cells an empty spot has.
 
-*It gets +5 points for every connected neighbor.
+* It gets +5 points for every connected neighbor.
 
 ### C. The "Biased" Playout
 During the simulation phase, instead of placing pieces completely randomly, the bot sorts the remaining empty cells based on the heuristic scores above.
