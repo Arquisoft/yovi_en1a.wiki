@@ -12,18 +12,18 @@
 # 📝 To-Do
 | **Task** | **Assigned To** |
 |:---------|:----------------|
-| [Usability Tests](https://github.com/Arquisoft/yovi_en1a/issues/143) | [Olga Alonso Grela](https://github.com/uo288066) |
-| [Monitoring and Profiling](https://github.com/Arquisoft/yovi_en1a/issues/154) | [Clara Fernández Pérez](https://github.com/megu-hub) |
+| [Bug: GamerBot breaks at some point](https://github.com/Arquisoft/yovi_en1a/issues/176) | [Olga Alonso Grela](https://github.com/uo288066) |
+| [Bug: GamerBot breaks at some point](https://github.com/Arquisoft/yovi_en1a/issues/176) | [Clara Fernández Pérez](https://github.com/megu-hub) |
 | [Load Tests](https://github.com/Arquisoft/yovi_en1a/issues/128) | [Clara Fernández Pérez](https://github.com/megu-hub) |
-| [Gamemodes](https://github.com/Arquisoft/yovi_en1a/issues/156) | [Emre Sen](https://github.com/emresen12) |
-| [Create a difficult bot](https://github.com/Arquisoft/yovi_en1a/issues/140)|[Marvin Kickel](https://github.com/m8rvin) |
+| [Bug: GamerBot breaks at some point](https://github.com/Arquisoft/yovi_en1a/issues/176) | [Emre Sen](https://github.com/emresen12) |
+| [Bug: GamerBot breaks at some point](https://github.com/Arquisoft/yovi_en1a/issues/176)|[Marvin Kickel](https://github.com/m8rvin) |
 | [Separate E2E Tests](https://github.com/Arquisoft/yovi_en1a/issues/139) | [Donato Giuliano](https://github.com/donatogiuliano) |
 
 # ✅ Finished Tasks 
 | **Task** | **Assigned To** |
 |:---------|:----------------|
-| [Change Profile Avatar](https://github.com/Arquisoft/yovi_en1a/pull/149) | [Olga Alonso Grela](https://github.com/uo288066) |
-| [Swagger API Documentation](https://github.com/Arquisoft/yovi_en1a/pull/145) | [Marvin Kickel](https://github.com/m8rvin) |
+| [UI: Profile avatars](https://github.com/Arquisoft/yovi_en1a/pull/148) | [Olga Alonso Grela](https://github.com/uo288066) |
+| [Rust: Create a difficult bot](https://github.com/Arquisoft/yovi_en1a/pull/140) | [Marvin Kickel](https://github.com/m8rvin) |
 
 ## Optional Points
 - We should implement another gamemode: 
