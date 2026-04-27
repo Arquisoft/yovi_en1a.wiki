@@ -14,7 +14,7 @@
 </details>
 
 <details>
-  <summary><b>Sprint 1 (Prototype)</b></summary>
+  <summary><b>Sprint 1 (v0.1 Prototype)</b></summary>
 
   - [Week 5: 02/03](https://github.com/Arquisoft/yovi_en1a/wiki/Session-4)
   - [Week 6: 09/03](https://github.com/Arquisoft/yovi_en1a/wiki/Session-5)
