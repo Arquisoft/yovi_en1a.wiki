@@ -31,7 +31,7 @@
 </details>
 
 <details>
-  <summary><b>Sprint 3 (v1.1)</b></summary>
+  <summary><b>Sprint 3 (v2.0)</b></summary>
 
   - [Week 11: 20/04](https://github.com/Arquisoft/yovi_en1a/wiki/Session-8)
   - [Week 12: 27/04](https://github.com/Arquisoft/yovi_en1a/wiki/Session-9)
