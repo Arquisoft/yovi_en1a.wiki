@@ -54,7 +54,7 @@
 </details>
 
 <details>
-<summary><b>Sprint 3: Continuous Deployment (v.1.1)</b></summary>
+<summary><b>Sprint 3: Continuous Deployment (v2.0)</b></summary>
 <br>
 
 | Date | Event | Documentation |
