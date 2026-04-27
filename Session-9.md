@@ -26,10 +26,7 @@
 | [Rust: Create a difficult bot](https://github.com/Arquisoft/yovi_en1a/pull/140) | [Marvin Kickel](https://github.com/m8rvin) |
 
 ## Optional Points
-- We should implement another gamemode: 
-  - **WhY Not**: The first player that connects the three edges loses.
-  - **Fortune Y**: Before each move, a dice or a coin is used to choose who will be the next player.
-  - **Master Y**: The same rules as in standard Y, but each player places two pieces by turn.
+
 
 ---
 Made by [Marvin Kickel](https://github.com/m8rvin)
